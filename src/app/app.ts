@@ -1,6 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
+declare global {
+  interface Window {
+    hudsonInit: () => void;
+  }
+}
+
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet],
